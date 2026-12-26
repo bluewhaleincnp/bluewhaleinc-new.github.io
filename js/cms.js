@@ -9,7 +9,15 @@ document.addEventListener("DOMContentLoaded", async () => {
   const maps = await Promise.all(tabs.map((tab) => Data.getKeyValueMap(tab)));
   const values = Object.fromEntries(
     Object.entries(Object.assign({}, ...maps))
-      .map(([k, v]) => [k.trim().toLowerCase(), String(v).trim()])
+      // "Phone Display " and "phone-display" both become phone_display
+      .map(([k, v]) => [
+        k
+          .replace(/[\u200B-\u200D\uFEFF]/g, "")
+          .trim()
+          .toLowerCase()
+          .replace(/[\s-]+/g, "_"),
+        String(v).trim(),
+      ])
       .filter(([, v]) => v),
   );
   if (!Object.keys(values).length) return; // keep the HTML fallback
@@ -23,7 +31,13 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   /** Returns a safe link for the value, or '' if it is not one we allow. */
   function toHref(value, prefix = "") {
-    if (prefix === "tel:") return `tel:${value.replace(/[^\d+]/g, "")}`;
+    if (prefix === "tel:") {
+      // First number only if several are listed; add Nepal's code where it is missing
+      let tel = value.split(/[,/|]/)[0].replace(/[^\d+]/g, "");
+      if (/^977\d{8,10}$/.test(tel)) tel = `+${tel}`;
+      else if (/^9\d{9}$/.test(tel)) tel = `+977${tel}`;
+      return tel ? `tel:${tel}` : "";
+    }
     if (prefix === "mailto:") return `mailto:${value.replace(/^mailto:/i, "")}`;
     return /^https:\/\//i.test(value) ? value : "";
   }
