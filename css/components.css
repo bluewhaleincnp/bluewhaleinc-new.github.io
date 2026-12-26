@@ -1195,3 +1195,33 @@
         font-size: 1.05rem;
     }
 }
+
+/* ---------- Product description ---------- */
+#product-description {
+    white-space: pre-line;
+    line-height: 1.7;
+    color: #334155;
+    overflow-wrap: anywhere;
+}
+
+#product-description>*+* {
+    margin-top: .9rem;
+}
+
+#product-description :is(ul, ol) {
+    padding-left: 1.4rem;
+}
+
+#product-description li {
+    margin-bottom: .45rem;
+    padding-left: .2rem;
+}
+
+#product-description li:last-child {
+    margin-bottom: 0;
+}
+
+#product-description li::marker {
+    color: var(--accent);
+    font-weight: 600;
+}

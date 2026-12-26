@@ -87,6 +87,56 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ---------- Rendering ---------- */
+  /** Renders Sheet text as paragraphs and lists using textContent only. */
+  function renderFormattedDescription(container, text) {
+    // Re-split "1. a 2. b 3. c" typed on one line, only for a true 1, 2, 3 sequence
+    const unflatten = (line) => {
+      const cuts = [];
+      let from = 0;
+      for (let n = 1; ; n++) {
+        const marker = new RegExp(`(^|\\s)${n}\\.\\s`, "g");
+        marker.lastIndex = from;
+        const found = marker.exec(line);
+        if (!found) break;
+        cuts.push(found.index + found[1].length);
+        from = marker.lastIndex;
+      }
+      if (cuts.length < 2) return [line];
+      return [0, ...cuts].map((start, i) => line.slice(start, cuts[i]));
+    };
+
+    const lines = String(text || "")
+      .replace(/\r\n?/g, "\n")
+      .split("\n")
+      .flatMap(unflatten)
+      .map((l) => l.trim())
+      .filter(Boolean);
+
+    const nodes = [];
+    let list = null;
+    lines.forEach((line) => {
+      const numbered = line.match(/^(\d{1,3})[.)]\s+(.*)$/);
+      const bullet = line.match(/^(?:[-*]\s+|•\s*)(.*)$/);
+      if (!numbered && !bullet) {
+        list = null;
+        nodes.push(
+          Object.assign(document.createElement("p"), { textContent: line }),
+        );
+        return;
+      }
+      const tag = numbered ? "OL" : "UL";
+      if (list?.tagName !== tag) {
+        list = document.createElement(tag);
+        nodes.push(list);
+      }
+      const item = document.createElement("li");
+      item.textContent = numbered ? numbered[2] : bullet[1];
+      if (numbered) item.value = Number(numbered[1]); // keep the Sheet's numbering
+      list.append(item);
+    });
+    container.replaceChildren(...nodes);
+  }
+
   function renderInfo() {
     const out = product.stock_status === "Out of Stock";
     const quote = product.price_type === "QUOTE";
@@ -136,7 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
         : "Add to Cart";
     button.disabled = out;
 
-    $("product-description").textContent = product.description;
+    renderFormattedDescription($("product-description"), product.description);
     $("description-panel").hidden = !product.description;
   }
 
