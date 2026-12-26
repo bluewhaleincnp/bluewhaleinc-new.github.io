@@ -1,0 +1,162 @@
+[
+    {
+        "id": "TM-001",
+        "name": "850W Impact Drill",
+        "brand": "SeaForge",
+        "category": "Tools & Machinery",
+        "subcategory": "Power Tools",
+        "price": 6500,
+        "compare_price": 7800,
+        "price_type": "FIXED",
+        "stock_status": "In Stock",
+        "short_desc": "Compact 13 mm impact drill for masonry, wood and metal.",
+        "description": "A variable-speed drill with reversible rotation and a side handle. Suited to site work and household fitting jobs.",
+        "specs": "Power: 850W | Chuck: 13 mm | Voltage: 220V | Warranty: 6 Months",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Impact+Drill",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Impact+Drill",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=Impact+Drill+side"
+        ],
+        "featured": true
+    },
+    {
+        "id": "TM-002",
+        "name": "200A Inverter Welding Machine",
+        "brand": "Voltera",
+        "category": "Tools & Machinery",
+        "subcategory": "Welding",
+        "price": 18500,
+        "compare_price": null,
+        "price_type": "FIXED",
+        "stock_status": "In Stock",
+        "short_desc": "Portable IGBT inverter welder for fabrication and repair.",
+        "description": "Delivers a stable arc for mild steel work and is light enough to carry between sites. Includes electrode holder and earth clamp.",
+        "specs": "Current: 20-200A | Voltage: 220V | Type: IGBT MMA | Warranty: 1 Year",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Welding+Machine",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Welding+Machine",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=Welding+Machine+side"
+        ],
+        "featured": true
+    },
+    {
+        "id": "TM-003",
+        "name": "Industrial Screw Air Compressor",
+        "brand": "Northpeak",
+        "category": "Tools & Machinery",
+        "subcategory": "Machinery",
+        "price": null,
+        "compare_price": null,
+        "price_type": "QUOTE",
+        "stock_status": "Pre-Order",
+        "short_desc": "Continuous-duty 10 HP compressor for workshops and factories.",
+        "description": "Built for long running hours with low noise and an enclosed cabinet. Price depends on tank size, delivery and installation.",
+        "specs": "Power: 10 HP | Pressure: 8 bar | Supply: 415V 3-Phase | Warranty: 1 Year",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Air+Compressor",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Air+Compressor",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=Air+Compressor+side"
+        ],
+        "featured": true
+    },
+    {
+        "id": "TM-004",
+        "name": "Concrete Mixer Machine",
+        "brand": "SeaForge",
+        "category": "Tools & Machinery",
+        "subcategory": "Construction",
+        "price": null,
+        "compare_price": null,
+        "price_type": "QUOTE",
+        "stock_status": "In Stock",
+        "short_desc": "Heavy-duty drum mixer for construction contractors.",
+        "description": "A towable mixer with a choice of electric or diesel drive. Ask for a quote matched to your batch size.",
+        "specs": "Drum: 350 L | Drive: Electric or Diesel | Warranty: 6 Months",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Mixer+Machine",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Mixer+Machine",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=Mixer+Machine+side"
+        ],
+        "featured": false
+    },
+    {
+        "id": "TG-001",
+        "name": "Wireless Noise Cancelling Headphones",
+        "brand": "Auralis",
+        "category": "Tech & Gadgets",
+        "subcategory": "Audio",
+        "price": 8900,
+        "compare_price": 10500,
+        "price_type": "FIXED",
+        "stock_status": "In Stock",
+        "short_desc": "Over-ear Bluetooth headphones with active noise cancellation.",
+        "description": "Comfortable cushioned cups with a built-in microphone for calls. Folds flat for travel.",
+        "specs": "Bluetooth: 5.3 | Battery: 40 Hours | Charging: USB-C | Warranty: 6 Months",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Cancelling+Headphones",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Cancelling+Headphones",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=Cancelling+Headphones+side"
+        ],
+        "featured": true
+    },
+    {
+        "id": "TG-002",
+        "name": "Mechanical Keyboard",
+        "brand": "Keynest",
+        "category": "Tech & Gadgets",
+        "subcategory": "Workstation",
+        "price": 4500,
+        "compare_price": null,
+        "price_type": "FIXED",
+        "stock_status": "In Stock",
+        "short_desc": "Tenkeyless mechanical keyboard with hot-swappable switches.",
+        "description": "A compact layout that leaves more desk room for your mouse. White backlight and detachable cable.",
+        "specs": "Layout: TKL | Switches: Brown | Connection: USB-C | Warranty: 1 Year",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Mechanical+Keyboard",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Mechanical+Keyboard",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=Mechanical+Keyboard+side"
+        ],
+        "featured": false
+    },
+    {
+        "id": "TG-003",
+        "name": "7-in-1 USB-C Hub",
+        "brand": "Linkora",
+        "category": "Tech & Gadgets",
+        "subcategory": "Workstation",
+        "price": 3200,
+        "compare_price": 3800,
+        "price_type": "FIXED",
+        "stock_status": "Out of Stock",
+        "short_desc": "Aluminium hub adding HDMI, USB and card slots to your laptop.",
+        "description": "Connect a monitor, drives and memory cards through one port. Supports pass-through charging.",
+        "specs": "Ports: 7 | HDMI: 4K 30Hz | Power Delivery: 100W | Warranty: 6 Months",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=USB-C+Hub",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=USB-C+Hub",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=USB-C+Hub+side"
+        ],
+        "featured": false
+    },
+    {
+        "id": "TG-004",
+        "name": "Smart Fitness Watch",
+        "brand": "Auralis",
+        "category": "Tech & Gadgets",
+        "subcategory": "Wearables",
+        "price": 5600,
+        "compare_price": null,
+        "price_type": "FIXED",
+        "stock_status": "Pre-Order",
+        "short_desc": "Everyday smartwatch with heart-rate and sleep tracking.",
+        "description": "A bright touch display with phone notifications and multiple sport modes. Water resistant for daily wear.",
+        "specs": "Display: 1.43 inch AMOLED | Battery: 7 Days | Rating: IP68 | Warranty: 6 Months",
+        "image_url": "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Fitness+Watch",
+        "gallery_urls": [
+            "https://placehold.co/800x600/E0F2FE/0B4F8A/png?text=Fitness+Watch",
+            "https://placehold.co/800x600/F1F5F9/0B4F8A/png?text=Fitness+Watch+side"
+        ],
+        "featured": false
+    }
+]

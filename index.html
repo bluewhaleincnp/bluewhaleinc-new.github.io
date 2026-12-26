@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Blue Whale Inc. | Tools, Machinery &amp; Tech Gadgets in Nepal
+    </title>
+    <meta name="author" content="Roshan Shrestha" />
+    <link rel="author" href="https://stharoshan.com.np" />
+    <meta
+      name="description"
+      content="Shop power tools, machinery and tech gadgets in Nepal. Retail orders on WhatsApp, plus bulk pricing and quotes for businesses."
+    />
+    <link rel="canonical" href="https://www.bluewhaleinc.com.np/" />
+    <meta name="theme-color" content="#0B4F8A" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Blue Whale Inc." />
+    <meta
+      property="og:title"
+      content="Blue Whale Inc. | Tools, Machinery &amp; Tech Gadgets in Nepal"
+    />
+    <meta
+      property="og:description"
+      content="Shop power tools, machinery and tech gadgets in Nepal. Retail orders on WhatsApp, plus bulk pricing and quotes for businesses."
+    />
+    <meta property="og:url" content="https://www.bluewhaleinc.com.np/" />
+    <meta
+      property="og:image"
+      content="https://www.bluewhaleinc.com.np/assets/images/og-cover.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Blue Whale Inc. | Tools, Machinery &amp; Tech Gadgets in Nepal"
+    />
+    <meta
+      name="twitter:description"
+      content="Shop power tools, machinery and tech gadgets in Nepal. Retail orders on WhatsApp, plus bulk pricing and quotes for businesses."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.bluewhaleinc.com.np/assets/images/og-cover.jpg"
+    />
+
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.bluewhaleinc.com.np/#org",
+            "name": "Blue Whale Inc.",
+            "url": "https://www.bluewhaleinc.com.np/",
+            "logo": "https://www.bluewhaleinc.com.np/assets/images/favicon.svg"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.bluewhaleinc.com.np/#website",
+            "url": "https://www.bluewhaleinc.com.np/",
+            "name": "Blue Whale Inc.",
+            "publisher": { "@id": "https://www.bluewhaleinc.com.np/#org" },
+            "creator": {
+              "@type": "Person",
+              "name": "Roshan Shrestha",
+              "url": "https://stharoshan.com.np"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="wave"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+
+    <header class="navbar">
+      <nav class="container navbar__inner" aria-label="Main">
+        <a class="logo" href="index.html">Blue Whale Inc.</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html?cat=tools">Tools &amp; Machinery</a></li>
+          <li><a href="shop.html?cat=tech">Tech &amp; Gadgets</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button
+          type="button"
+          class="icon-btn"
+          data-open="search-panel"
+          aria-controls="search-panel"
+          aria-expanded="false"
+          aria-label="Search products"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="M20 20l-4-4" />
+          </svg>
+        </button>
+        <button
+          type="button"
+          class="icon-btn"
+          data-open="cart-drawer"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+          aria-label="Open cart"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M3 4h2l2.500 11h11L21 7H6" />
+            <circle cx="9" cy="20" r="1.300" />
+            <circle cx="17" cy="20" r="1.300" />
+          </svg>
+          <span class="cart-count" id="cart-count" hidden></span>
+        </button>
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          data-open="mobile-menu"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__inner">
+          <div>
+            <h1 data-cms="home_hero_title">
+              Tools that build. Tech that keeps you moving.
+            </h1>
+            <p class="hero__lead" data-cms="home_hero_subtitle">
+              Blue Whale Inc. supplies industrial tools, machinery and modern
+              gadgets across Nepal, for households, workshops and businesses.
+            </p>
+            <div class="hero__cta">
+              <a class="btn-primary" href="shop.html?cat=tools"
+                >Explore Tools &amp; Machinery</a
+              >
+              <a class="btn-outline" href="shop.html?cat=tech"
+                >Browse Tech &amp; Gadgets</a
+              >
+            </div>
+          </div>
+          <aside class="order-paths" aria-label="How to order">
+            <div>
+              <h2>Buying a few items?</h2>
+              <p>Add them to your cart and send the order on WhatsApp.</p>
+            </div>
+            <div>
+              <h2>Buying in bulk or heavy machinery?</h2>
+              <p>Tell us what you need and we will prepare a quote.</p>
+              <a href="contact.html#quote">Request a quote</a>
+            </div>
+          </aside>
+        </div>
+        <ul class="container trust">
+          <li>Authentic products</li>
+          <li>Delivery across Nepal</li>
+          <li>B2B and bulk pricing</li>
+          <li>Direct support</li>
+        </ul>
+      </section>
+
+      <section class="section container" aria-labelledby="cat-title">
+        <h2 id="cat-title" class="section-title">Shop by category</h2>
+        <div class="bento">
+          <a class="portal portal--tools reveal" href="shop.html?cat=tools"
+            ><h3>Tools &amp; Machinery</h3>
+            <p>Power tools, workshop equipment and industrial machinery.</p>
+            <span>Shop tools</span></a
+          >
+          <a class="portal portal--tech reveal" href="shop.html?cat=tech"
+            ><h3>Tech &amp; Gadgets</h3>
+            <p>Smart devices, accessories and workstation gear.</p>
+            <span>Shop tech</span></a
+          >
+        </div>
+      </section>
+
+      <section class="section container" aria-labelledby="featured-title">
+        <h2 id="featured-title" class="section-title">Featured products</h2>
+        <div
+          class="grid"
+          id="featured-products"
+          aria-live="polite"
+          aria-busy="true"
+        ></div>
+        <noscript><p>Turn on JavaScript to see featured products.</p></noscript>
+        <p class="section-more">
+          <a class="btn-outline" href="shop.html">View Full Catalog</a>
+        </p>
+      </section>
+
+      <section class="b2b">
+        <div class="container b2b__inner reveal">
+          <div>
+            <h2 data-cms="home_b2b_title">
+              Buying for a site, workshop or business?
+            </h2>
+            <p data-cms="home_b2b_text">
+              Get bulk pricing and custom quotes for heavy machinery.
+            </p>
+          </div>
+          <div class="hero__cta">
+            <a class="btn-quote" href="contact.html#quote">Request a Quote</a>
+            <a
+              class="btn-whatsapp"
+              data-whatsapp
+              data-cms-whatsapp="true"
+              href="https://wa.me/9779800000000"
+              target="_blank"
+              rel="noopener"
+              >Chat on WhatsApp</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" aria-labelledby="why-title">
+        <h2 id="why-title" class="section-title">Why choose Blue Whale Inc.</h2>
+        <div class="grid">
+          <article class="feature reveal">
+            <svg
+              class="feature__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M12 3l8 3v5c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10V6z"
+              />
+              <path d="M8.500 12l2.500 2.500 4.500-5" />
+            </svg>
+            <h3>Verified quality</h3>
+            <p>Authentic products with clear specifications before you buy.</p>
+          </article>
+          <article class="feature reveal">
+            <svg
+              class="feature__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M3 6h11v10H3zM14 10h4l3 3v3h-7" />
+              <circle cx="7" cy="17" r="2" />
+              <circle cx="17" cy="17" r="2" />
+            </svg>
+            <h3>Nationwide delivery</h3>
+            <p>
+              We deliver across Nepal. Ask us about timing and charges for your
+              area.
+            </p>
+          </article>
+          <article class="feature reveal">
+            <svg
+              class="feature__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M14.500 6.500a4 4 0 0 0-5 5L4 17l3 3 5.500-5.500a4 4 0 0 0 5-5L15 12l-3-3z"
+              />
+            </svg>
+            <h3>Warranty and support</h3>
+            <p>
+              Check warranty terms per product and reach us directly for help.
+            </p>
+          </article>
+          <article class="feature reveal">
+            <svg
+              class="feature__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 8l8-4 8 4v8l-8 4-8-4zM4 8l8 4 8-4M12 12v8" />
+            </svg>
+            <h3>Retail and wholesale</h3>
+            <p>Order a single item or request pricing for a bulk purchase.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div>
+          <a class="logo" href="index.html">Blue Whale Inc.</a>
+          <p class="text-muted">
+            Tools, machinery and tech gadgets for retail and wholesale buyers in
+            Nepal.
+          </p>
+        </div>
+        <div>
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="shop.html?cat=tools">Tools &amp; Machinery</a></li>
+            <li><a href="shop.html?cat=tech">Tech &amp; Gadgets</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact and B2B</h4>
+          <ul>
+            <li><a href="contact.html#quote">Request a quote</a></li>
+            <li>
+              <a
+                data-whatsapp
+                data-cms-whatsapp="true"
+                href="https://wa.me/9779800000000"
+                target="_blank"
+                rel="noopener"
+                >WhatsApp us</a
+              >
+            </li>
+            <li data-cms="address">Kathmandu, Nepal</li>
+            <li data-cms-row hidden><span data-cms="hours"></span></li>
+            <li data-cms-row hidden>
+              <a
+                data-cms="phone"
+                data-cms-href="phone"
+                data-cms-prefix="tel:"
+              ></a>
+            </li>
+            <li data-cms-row hidden>
+              <a
+                data-cms="email"
+                data-cms-href="email"
+                data-cms-prefix="mailto:"
+              ></a>
+            </li>
+            <li data-cms-row hidden>
+              <a data-cms-href="facebook_url" target="_blank" rel="noopener"
+                >Facebook</a
+              >
+            </li>
+            <li data-cms-row hidden>
+              <a data-cms-href="instagram_url" target="_blank" rel="noopener"
+                >Instagram</a
+              >
+            </li>
+            <li data-cms-row hidden>
+              <a data-cms-href="tiktok_url" target="_blank" rel="noopener"
+                >TikTok</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        © 2026 Blue Whale Inc. · Designed &amp; Developed by
+        <a
+          href="https://stharoshan.com.np"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Roshan Shrestha</a
+        >
+      </div>
+    </footer>
+
+    <div class="overlay"></div>
+    <aside
+      class="drawer mobile-menu"
+      id="mobile-menu"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Menu"
+    >
+      <div class="drawer__head">
+        <strong>Menu</strong
+        ><button
+          type="button"
+          class="icon-btn"
+          data-close
+          aria-label="Close menu"
+        >
+          ✕
+        </button>
+      </div>
+      <nav class="drawer__body" aria-label="Mobile">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html?cat=tools">Tools &amp; Machinery</a></li>
+          <li><a href="shop.html?cat=tech">Tech &amp; Gadgets</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </aside>
+    <aside class="drawer" id="cart-drawer"></aside>
+
+    <script src="js/config.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/cms.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/pages/home.js" defer></script>
+  </body>
+</html>
