@@ -11,7 +11,7 @@ window.SITE_CONFIG = Object.freeze({
   set whatsappNumber(value) {
     liveWhatsappNumber = value;
   },
-  formspreeEndpoint: "https://formspree.io/f/YOUR_FORM_ID",
+  formspreeEndpoint: "https://formspree.io/f/meakvrdp",
 
   /* Published CSV links: File > Share > Publish to web > pick the tab > CSV.
      Anyone can read a published tab, so keep private data out. */
