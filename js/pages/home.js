@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   function card(p) {
-    const url = `product.html?id=${encodeURIComponent(p.id)}`;
+    const url = `/product?id=${encodeURIComponent(p.id)}`;
     const out = p.stock_status === "Out of Stock";
     const quote = p.price_type === "QUOTE";
     const stockClass = out
@@ -78,7 +78,7 @@ document.addEventListener("DOMContentLoaded", () => {
       } else {
         message(
           "No featured products right now.",
-          '<a class="btn-outline" href="shop.html">View Full Catalog</a>',
+          '<a class="btn-outline" href="/shop">View Full Catalog</a>',
         );
       }
     } catch (err) {

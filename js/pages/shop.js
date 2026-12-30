@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
   let timer;
 
   function card(p) {
-    const url = `product.html?id=${encodeURIComponent(p.id)}`;
+    const url = `/product?id=${encodeURIComponent(p.id)}`;
     const out = p.stock_status === "Out of Stock";
     const quote = p.price_type === "QUOTE";
     const stockClass = out

@@ -1,6 +1,17 @@
 /** Shared UI: loader, scroll reveal, drawers, active nav. Load with `defer`. */
 (() => {
   "use strict";
+  // Old ".html" links: show the clean address, keeping ?query and #hash
+  const cleanPath = location.pathname.replace(
+    /(\/index)?\.html$/,
+    (m, index) => (index ? "/" : ""),
+  );
+  if (cleanPath !== location.pathname)
+    history.replaceState(
+      history.state,
+      "",
+      cleanPath + location.search + location.hash,
+    );
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 
   /* ---------- Loader: hide on load, or after 1.5s at most ---------- */
@@ -139,7 +150,7 @@
     const panel = inject(`
       <div class="search-panel" id="search-panel" role="dialog" aria-modal="true" aria-label="Search products">
         <div class="container">
-          <form class="search-panel__form" role="search" action="shop.html">
+          <form class="search-panel__form" role="search" action="/shop">
             <input type="search" id="site-search" name="q" placeholder="Search by name, brand or SKU" aria-label="Search products" autocomplete="off" autofocus>
             <button type="submit" class="btn-primary">Search</button>
             <button type="button" class="icon-btn" data-close aria-label="Close search">✕</button>
@@ -171,7 +182,7 @@
           matches
             .map(
               (p) => `
-          <a class="search-result" href="product.html?id=${encodeURIComponent(p.id)}">
+          <a class="search-result" href="/product?id=${encodeURIComponent(p.id)}">
             <img src="${esc(Data.getImageUrl(p.image_url, "card"))}" alt="" width="48" height="48">
             <span><strong>${esc(p.name)}</strong><small>${esc(p.brand || "")}</small></span>
             <b>${esc(Data.formatPrice(p))}</b>

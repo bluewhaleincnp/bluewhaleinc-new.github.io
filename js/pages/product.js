@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   function card(p) {
-    const url = `product.html?id=${encodeURIComponent(p.id)}`;
+    const url = `/product?id=${encodeURIComponent(p.id)}`;
     const out = p.stock_status === "Out of Stock";
     const quote = p.price_type === "QUOTE";
     const stockClass = out
@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const getQty = () =>
     Math.min(999, Math.max(1, Math.floor(Number(qtyInput.value)) || 1));
   const pageUrl = () =>
-    `${CFG.siteUrl}/product.html?id=${encodeURIComponent(product.id)}`;
+    `${CFG.siteUrl}/product?id=${encodeURIComponent(product.id)}`;
   const absolute = (url) => new URL(url, `${CFG.siteUrl}/`).href;
   const images = () => [
     ...new Set([product.image_url, ...product.gallery_urls].filter(Boolean)),
@@ -141,10 +141,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const out = product.stock_status === "Out of Stock";
     const quote = product.price_type === "QUOTE";
     const slug = categorySlug();
-    const catUrl = slug ? `shop.html?cat=${slug}` : "shop.html";
+    const catUrl = slug ? `/shop?cat=${slug}` : "/shop";
 
     $("product-breadcrumb").innerHTML =
-      `<a href="index.html">Home</a> / <a href="${catUrl}">${esc(product.category || "Shop")}</a> / <span aria-current="page">${esc(product.name)}</span>`;
+      `<a href="/">Home</a> / <a href="${catUrl}">${esc(product.category || "Shop")}</a> / <span aria-current="page">${esc(product.name)}</span>`;
     const stockClass = out
       ? "badge--out"
       : product.stock_status === "Pre-Order"
@@ -169,7 +169,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (quote) {
       $("product-price").innerHTML =
-        `<div class="quote-callout"><strong>Request Quote</strong><span>Priced to your requirement. Add it to your cart or <a href="contact.html?product=${encodeURIComponent(product.id)}#quote">use the quote form</a>.</span></div>`;
+        `<div class="quote-callout"><strong>Request Quote</strong><span>Priced to your requirement. Add it to your cart or <a href="/contact?product=${encodeURIComponent(product.id)}#quote">use the quote form</a>.</span></div>`;
     } else {
       const was = product.compare_price;
       const saving = was ? Math.round((1 - product.price / was) * 100) : 0;
@@ -255,6 +255,11 @@ document.addEventListener("DOMContentLoaded", () => {
       if (pictures[0]) setMeta(`meta[${attr}="${net}:image"]`, pictures[0]);
     });
     setMeta('meta[property="og:url"]', pageUrl());
+    // 1200x630 describes the default image only, not product photos
+    if (pictures[0])
+      document
+        .querySelectorAll('meta[property^="og:image:"]')
+        .forEach((m) => m.remove());
 
     const schema = {
       "@context": "https://schema.org",

@@ -23,14 +23,13 @@
       property="og:description"
       content="Product details, specifications and pricing for tools, machinery and tech gadgets from Blue Whale Inc., Nepal."
     />
-    <meta
-      property="og:url"
-      content="https://www.bluewhaleinc.com.np/product.html"
-    />
+    <meta property="og:url" content="https://www.bluewhaleinc.com.np/product" />
     <meta
       property="og:image"
-      content="https://www.bluewhaleinc.com.np/assets/images/og-cover.jpg"
+      content="https://www.bluewhaleinc.com.np/assets/images/og-default.jpg"
     />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -42,7 +41,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://www.bluewhaleinc.com.np/assets/images/og-cover.jpg"
+      content="https://www.bluewhaleinc.com.np/assets/images/og-default.jpg"
     />
 
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
@@ -65,13 +64,13 @@
 
     <header class="navbar">
       <nav class="container navbar__inner" aria-label="Main">
-        <a class="logo" href="index.html">Blue Whale Inc.</a>
+        <a class="logo" href="/">Blue Whale Inc.</a>
         <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="shop.html?cat=tools">Tools &amp; Machinery</a></li>
-          <li><a href="shop.html?cat=tech">Tech &amp; Gadgets</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/shop?cat=tools">Tools &amp; Machinery</a></li>
+          <li><a href="/shop?cat=tech">Tech &amp; Gadgets</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
         <button
           type="button"
@@ -129,7 +128,7 @@
 
     <main class="container product-page">
       <nav class="breadcrumb" id="product-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a> / <a href="shop.html">Shop</a>
+        <a href="/">Home</a> / <a href="/shop">Shop</a>
       </nav>
 
       <div
@@ -144,7 +143,7 @@
       <noscript
         ><p>
           Turn on JavaScript to view product details, or
-          <a href="index.html">return home</a>.
+          <a href="/">return home</a>.
         </p></noscript
       >
 
@@ -156,7 +155,7 @@
         <button type="button" class="btn-outline" id="product-retry" hidden>
           Try again
         </button>
-        <a class="btn-primary" href="shop.html">Back to Shop</a>
+        <a class="btn-primary" href="/shop">Back to Shop</a>
       </div>
 
       <div id="product-detail" hidden>
@@ -256,7 +255,7 @@
     <footer class="footer">
       <div class="container footer__grid">
         <div>
-          <a class="logo" href="index.html">Blue Whale Inc.</a>
+          <a class="logo" href="/">Blue Whale Inc.</a>
           <p class="text-muted">
             Tools, machinery and tech gadgets for retail and wholesale buyers in
             Nepal.
@@ -265,21 +264,21 @@
         <div>
           <h4>Categories</h4>
           <ul>
-            <li><a href="shop.html?cat=tools">Tools &amp; Machinery</a></li>
-            <li><a href="shop.html?cat=tech">Tech &amp; Gadgets</a></li>
+            <li><a href="/shop?cat=tools">Tools &amp; Machinery</a></li>
+            <li><a href="/shop?cat=tech">Tech &amp; Gadgets</a></li>
           </ul>
         </div>
         <div>
           <h4>Company</h4>
           <ul>
-            <li><a href="about.html">About</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
           </ul>
         </div>
         <div>
           <h4>Contact and B2B</h4>
           <ul>
-            <li><a href="contact.html#quote">Request a quote</a></li>
+            <li><a href="/contact#quote">Request a quote</a></li>
             <li>
               <a
                 data-whatsapp
@@ -356,11 +355,11 @@
       </div>
       <nav class="drawer__body" aria-label="Mobile">
         <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="shop.html?cat=tools">Tools &amp; Machinery</a></li>
-          <li><a href="shop.html?cat=tech">Tech &amp; Gadgets</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/shop?cat=tools">Tools &amp; Machinery</a></li>
+          <li><a href="/shop?cat=tech">Tech &amp; Gadgets</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
         </ul>
       </nav>
     </aside>
