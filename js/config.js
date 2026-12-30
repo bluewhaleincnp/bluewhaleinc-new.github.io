@@ -13,8 +13,6 @@ window.SITE_CONFIG = Object.freeze({
   },
   formspreeEndpoint: "https://formspree.io/f/meakvrdp",
 
-  /* Published CSV links: File > Share > Publish to web > pick the tab > CSV.
-     Anyone can read a published tab, so keep private data out. */
   sheets: Object.freeze({
     tools:
       "https://docs.google.com/spreadsheets/d/e/2PACX-1vS0tNdi4siqQ6_SP6lCdrVUrCmLJeWL-rGVZspz9tsa2EE3niPlxK5kemNp_JueAuBk3KjUkqALbEw5/pub?gid=0&single=true&output=csv",
